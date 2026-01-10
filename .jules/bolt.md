@@ -1,0 +1,3 @@
+## 2024-07-25 - Verification Dependencies
+**Learning:** Adding a heavy dependency like Playwright for simple visual verification of a static asset is an overreach. It introduces unnecessary bloat and complexity to the repository, violating the principle of making small, focused performance improvements.
+**Action:** For static assets, visual verification should be done using temporary files that are not committed to the repository. The final commit should only contain the optimized asset, without any new dependencies or configuration files.
