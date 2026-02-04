@@ -1,0 +1,3 @@
+## 2025-02-04 - Multi-byte character counting and SVG flattening
+**Learning:** Manual character counting or mental estimation for file size reduction in SVGs containing multi-byte characters (like Chinese characters) is unreliable. Tools like `wc -c` are essential for accurate measurement. Additionally, flattening SVG structure by moving `id`s from `<g>` to child elements is a safe and effective way to reduce file size and DOM complexity.
+**Action:** Always use `wc -c` to verify file size before documenting impact in comments or PRs. Prefer flattening `<g>` tags when they only contain a single child.
