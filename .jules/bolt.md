@@ -1,0 +1,3 @@
+## 2025-02-05 - SVG Optimization and Tool Behavior with Multi-byte Characters
+**Learning:** Even small files (under 1KB) can have their content truncated in `read_file` output if they contain multi-byte characters (like Chinese in SVG IDs or filenames), as the character limit (1000) may be reached before the end of the file. Additionally, inlining styles and flattening SVG structure is a reliable way to reduce asset size without visual regression.
+**Action:** Use `sed` or `cat` in segments to verify the complete content of files with non-ASCII characters. Use Playwright for visual regression testing of optimized assets.
